@@ -4,7 +4,7 @@ Whether you are getting custom shirts for yourself or mass sharing – it is imp
 
 •	Fabric variety: All the printing methods are not suitable for all types of fabrics. The material of the t-shirt plays a vital role in getting the final designs. The printing technique should be compatible with the material to get desired results. For example, a thick cotton shirt will not suit dye sublimation as it will ruin the shirt.
 
-•	Production speed: The speed of printing is very vital for deciding the production turnover. For [wholesale t-shirt printing](https://sinalite.com/en_us/apparel.html), a faster and economical printing technique is the best.
+•       Production speed: The speed of printing is very vital for deciding the production turnover. For [wholesale t-shirt printing](https://sinalite.com/en_us/apparel.html), a faster and economical printing technique is the best.
 
 •	Cost: The cost of printing is a crucial decision. When you need just one or two t-shirts, then it's okay to choose any technique but, if you seek bulk printing, then budget-friendly options are perfect. 
 
