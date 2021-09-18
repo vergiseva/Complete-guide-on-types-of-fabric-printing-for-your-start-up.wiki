@@ -1,4 +1,3 @@
-Welcome to the Complete-guide-on-types-of-fabric-printing-for-your-start-up wiki!
 Are you considering starting your business and thinking of printing press for personalized apparel? Well, this is one of the booming business ideas of the next decade. People want to explore apparel options and seek individual [printing on shirts](https://www.huffingtonpost.co.uk/entry/i-got-my-dogs-face-printed-on-a-t-shirt-and-so-can-you_n_55bf816be4b0b23e3ce34279) and other outfits. 
 
 Whether you are getting custom shirts for yourself or mass sharing – it is imperative to consider the various factors, the budget, printing technique, and the results. You have the widest variety of fabric and printing methods to get some of the most delicate designs on t-shirts. Here are the criteria for making a smart choice for printing:
